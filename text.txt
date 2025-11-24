@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kristen's Kleaning LLC</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #eaf3ec;
+    color: #1e2b20;
+    overflow-x: hidden;
+  }
+
+  :root {
+    --emerald-dark: #0f3d2e;
+    --emerald: #16694d;
+    --gold: #d4af37;
+    --glass-bg: rgba(255,255,255,0.18);
+  }
+
+  /* FULL HERO WITH TREE BACKGROUND */
+  .hero-section {
+    height: 95vh;
+    background: url('https://i.postimg.cc/wMd8SmF2/IMG-6917.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(3px);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 5;
+    color: white;
+    max-width: 900px;
+  }
+
+  .hero-title {
+    font-size: 4.2rem;
+    font-weight: 900;
+    text-shadow: 0 5px 35px rgba(0,0,0,0.7);
+  }
+
+  .hero-sub {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    opacity: .92;
+    font-weight: 600;
+  }
+
+  /* NAV */
+  nav {
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    padding: 22px;
+    font-weight: 800;
+    font-size: 1.25rem;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    z-index: 999;
+  }
+  nav a {
+    color: var(--emerald);
+    text-decoration: none;
+  }
+
+  /* SECTIONS */
+  section { padding: 100px 20px; max-width: 1350px; margin: auto; }
+  .section-title { text-align: center; font-size: 3.4rem; font-weight: 900; color: var(--emerald-dark); }
+  .section-sub { text-align: center; font-size: 1.3rem; opacity: .8; margin-bottom: 65px; }
+
+  /* GLASS CARDS */
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 45px; }
+  .glass-card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(14px);
+    border-radius: 25px;
+    padding: 40px;
+    border: 1px solid rgba(255,255,255,0.4);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.18);
+  }
+  .glass-card h3 { font-size: 2rem; margin-bottom: 15px; color: var(--emerald-dark); font-weight: 900; }
+
+  /* SCROLL GALLERY */
+  .scroll-gallery { display: flex; overflow-x: auto; gap: 25px; padding-bottom: 10px; }
+  .scroll-gallery img {
+    height: 280px;
+    border-radius: 20px;
+    flex-shrink: 0;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  }
+
+  /* WHY US */
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px,1fr)); gap: 40px; }
+  .why-box {
+    background: white;
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  }
+
+  /* CONTACT */
+  .contact-box {
+    background: white;
+    padding: 50px;
+    border-radius: 24px;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+  }
+  .btn {
+    padding: 18px 45px;
+    background: var(--emerald);
+    color: white;
+    border-radius: 14px;
+    font-weight: 800;
+    font-size: 1.3rem;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+  }
+
+  footer {
+    background: var(--emerald-dark);
+    padding: 50px;
+    text-align: center;
+    color: white;
+    font-size: 1.2rem;
+    margin-top: 120px;
+  }
+</style>
+<style>
+/* fade-in animation */
+.fade {opacity:0; animation: fadeIn 1.4s ease forwards;}
+@keyframes fadeIn {0%{opacity:0; transform: translateY(20px);}100%{opacity:1; transform: translateY(0);} }
+
+/* smooth slide-up */
+.slide-up {opacity:0; animation: slideUp 1.3s ease forwards;} 
+@keyframes slideUp {0%{opacity:0; transform: translateY(40px);}100%{opacity:1; transform: translateY(0);} }
+
+/* hero title glow */
+.hero-title {animation: glowIn 1.8s ease forwards;} 
+@keyframes glowIn {0%{opacity:0; text-shadow:none;}100%{opacity:1; text-shadow:0 0 25px rgba(255,255,255,0.6);} }
+</style>
+</head>
+<body>
+
+<!-- NEW FULL TREE HERO -->
+<div class="hero-section">
+  <div class="hero-content fade">
+    <h1 class="hero-title">Kristen's Kleaning LLC</h1>
+    <p class="hero-sub">Women-Owned • Premium Eco Cleaning • Gulfport, FL</p>
+    
+</div>
+</div>
+
+<section style="padding:80px 20px;max-width:1200px;margin:auto;text-align:center;" class="fade">
+  <p style="font-size:1.3rem;line-height:1.85;margin:0 auto 70px auto;max-width:950px;font-weight:600;color:#1e2b20;">
+    At Kristen’s Kleaning LLC, our philosophy is simple: a freshly cleaned home should feel like a breath of new life.
+    We don’t rush through spaces — we transform them. Using eco-conscious products, detail-focused methods,
+    and a women-owned standard of care, we bring harmony, clarity, and comfort into every room we touch.
+    Whether you need a total home reset, a gentle weekly refresh, or a reliable rental turnover,
+    our mission remains the same: deliver an experience that feels warm, calming, and beautifully renewed.
+    Your home deserves more than a basic clean — it deserves a touch of care.
+  </p>
+</section>
+<nav>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#why">Why Us</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="services" class="slide-up">
+<h2 class="section-title">Our Cleaning Services</h2>
+<p class="section-sub">Luxury-level cleaning with a soft, natural glow.</p>
+<p style="max-width:900px;margin:0 auto 60px auto;font-size:1.25rem;line-height:1.8;font-weight:600;color:#1e2b20;">
+  At Kristen’s Kleaning LLC, we don’t just clean — we elevate your home. From deep resets to gentle weekly refreshes,
+  every service is crafted with eco-conscious products and high‑end detail. We bring softness, clarity, and comfort
+  into every space we touch.
+</p>
+<div class="services-grid">
+  <div class="glass-card"><h3>Deep Cleaning</h3><p>A full home refresh using eco-safe products.</p></div>
+  <div class="glass-card"><h3>Maintenance Cleaning</h3><p>Weekly or bi-weekly services to keep your home pristine.</p></div>
+  <div class="glass-card"><h3>Move In / Move Out</h3><p>Perfect for transitions — spotless results.</p></div>
+  <div class="glass-card"><h3>Airbnb / Rental</h3><p>Detailed turnovers for consistent 5-star ratings.</p></div>
+</div>
+</section>
+
+<section id="gallery" class="slide-up">
+<h2 class="section-title">Scroll Through Our Work</h2>
+<p class="section-sub">Before & after transformations — swipe to explore.</p>
+<div class="scroll-gallery">
+<img src="https://i.postimg.cc/76HSXsrF/IMG_6912.jpg" />
+<img src="https://i.postimg.cc/SsScVTbw/IMG_6913.jpg" />
+<img src="https://i.postimg.cc/tTqFDSG8/IMG_6914.jpg" />
+<img src="https://i.postimg.cc/pTWKkGM4/IMG_6915.jpg" />
+<img src="https://i.postimg.cc/9Mmy18Hn/IMG_6916.jpg" />
+</div>
+</section>
+
+<section id="why" class="slide-up">
+<h2 class="section-title">Why Choose Us?</h2>
+<p class="section-sub">Cleaner. Fresher. Softer. Better.</p>
+<div class="why-grid">
+  <div class="why-box"><h3>🌿 Eco-Friendly</h3><p>Safe for families, pets, and the Earth.</p></div>
+  <div class="why-box"><h3>⭐ 4.7 Google Rating</h3><p>Trusted by the Gulfport community.</p></div>
+  <div class="why-box"><h3>✨ Women-Owned</h3><p>Compassionate, detail-driven service.</p></div>
+</div>
+</section>
+
+<section id="contact" class="slide-up">
+<h2 class="section-title">Contact Us</h2>
+<p class="section-sub">Book a cleaning or ask a question — we're here to help.</p>
+<div class="contact-box">
+  <p style="font-size:1.6rem;font-weight:900;">📞 (727) 249-6094</p>
+  <p style="font-size:1.2rem;margin-top:10px;">📍 Gulfport, FL 33707</p>
+  <a class="btn" href="tel:727249
